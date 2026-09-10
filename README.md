@@ -13,11 +13,19 @@ Mitigation Strategy: Security relies on a 4-checkpoint sequence: statistical sam
 
 Resource List:
 
-Cryptographic Hash Verification Methods
+- [Android Permission Audit Guide](https://happymoddapk.net/is-happymod-safe/) 
+  — Red-flag framework for evaluating 
+  install-time permission requests
 
-Android Permission Red-Flag Framework
+- Cryptographic Hash Verification Methods 
+  — SHA256 comparison against published 
+  base application signatures
 
-Play Integrity API Detection Mechanics
+- Play Integrity API Detection Mechanics 
+  — Server-side behavioral analysis and 
+  client modification detection protocols
 
-Link:
-For the complete technical documentation, step-by-step verification guides, and 2026 security updates, visit: happymoddapk.net
+For complete installation verification 
+procedures and step-by-step security 
+protocols, see the 
+[HappyMod safety guide](https://happymoddapk.net/is-happymod-safe/).
